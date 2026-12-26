@@ -1,5 +1,5 @@
 ## Hi, I’m Emil
 
-One of the lines hidden in the background of [my old portfolio](https://github.com/emilkup/portfolio-v1) reads [*“i think in versions”*](https://github.com/emilkup/portfolio-v1/blob/main/src/fullscreen-site.tsx#L29). I’m working on the next one.
+I work mostly with TypeScript and Swift. Right now I’m rebuilding [kupietz.dev](https://kupietz.dev/) and sharing the source for a few of my smaller projects here.
 
-I like experimenting with how things respond to a cursor. On that site, moving it pulls letters out of place. In [Dornwacht](https://github.com/emilkup/Dornwacht), drawing a line sends an ice dragon across the map.
+[Previous portfolio](https://github.com/emilkup/portfolio-v1) · [iPad Presenter](https://github.com/emilkup/ipad-presenter-ios) · [Dornwacht](https://github.com/emilkup/Dornwacht) · [BWINF 45](https://github.com/emilkup/bwinf-45-spielpunkte)
